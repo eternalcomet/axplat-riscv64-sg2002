@@ -29,4 +29,9 @@ impl PowerIf for PowerImpl {
             axcpu::asm::halt();
         }
     }
+
+    /// Get CPU number
+    fn cpu_num() -> usize {
+        1
+    }
 }
